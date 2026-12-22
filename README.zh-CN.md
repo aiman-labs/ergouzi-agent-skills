@@ -22,15 +22,18 @@ New API 及其他可复用工作流。
 
 - `ergouzi-image-gen`：提交和管理 Ergouzi 图片生成、编辑、虚拟试衣、放大与背景移除任务。
 - `ergouzi-video-gen`：提交和管理 Ergouzi 视频生成、动画、数字人与人物替换任务。
-- `nvcenter-test`：通过 NerveCenter 对用户提供的 API URL 和 Key 做模型验真、签名溯源，
-  或依次完成两种检测。
+- `claude-api-test`（原 `nvcenter-test`）：支持单组或多组 API URL + Key，
+  可单测 TrueClaude、单测 NerveCenter 或两个网站都测；支持模型验真与 NerveCenter
+  签名溯源，按目标、网站分别汇总报告。
 
 两个 Ergouzi 媒体 Skill 都需要 Python 3.10+、访问 `https://ergouzi.life` 的网络能力，以及在本地
 配置好的 Ergouzi API Key。
 
-`nvcenter-test` 需要浏览器自动化、访问 `https://nvcenter.cc` 及目标 API 的网络能力、
-已有的 NerveCenter 登录态，以及用户为当前任务提供的 API Key。检测会将连接信息发送给
-NerveCenter，可能消耗 API 额度并生成公开报告；该 Skill 不附带可执行脚本。
+`claude-api-test` 需要浏览器自动化、访问所选网站（`https://tclaude.cc` 和/或
+`https://nvcenter.cc`）及目标 API 的网络能力，以及用户为当前任务提供的 URL + Key。
+NerveCenter 需要登录时复用已有登录态；TrueClaude 的公开表单无需登录。检测会将连接
+信息发送给所选网站、消耗 API 额度，并可能生成公开或持链接可访问的报告。该 Skill
+不附带可执行脚本；已安装旧版的用户应将 `nvcenter-test` 替换为 `claude-api-test`。
 
 ## 安装
 
