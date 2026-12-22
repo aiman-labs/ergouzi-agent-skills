@@ -25,9 +25,16 @@ Available portable Skills:
   virtual try-on, upscaling, and background-removal tasks.
 - `ergouzi-video-gen` submits and manages Ergouzi video generation, animation,
   avatar, and person-replacement tasks.
+- `nvcenter-test` uses NerveCenter to check API model authenticity, trace response
+  signatures, or run both checks for a user-provided API URL and key.
 
-Both Skills require Python 3.10+, network access to `https://ergouzi.life`, and
-an Ergouzi API key configured locally.
+The two Ergouzi media Skills require Python 3.10+, network access to
+`https://ergouzi.life`, and an Ergouzi API key configured locally.
+
+`nvcenter-test` requires browser automation, network access to `https://nvcenter.cc`
+and the target API, an existing NerveCenter login session, and an API key supplied
+for the current task. Checks send connection details to NerveCenter, may consume
+API quota, and may produce public reports. It bundles no executable scripts.
 
 ## Installation
 

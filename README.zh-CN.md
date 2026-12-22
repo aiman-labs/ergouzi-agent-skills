@@ -22,9 +22,15 @@ New API 及其他可复用工作流。
 
 - `ergouzi-image-gen`：提交和管理 Ergouzi 图片生成、编辑、虚拟试衣、放大与背景移除任务。
 - `ergouzi-video-gen`：提交和管理 Ergouzi 视频生成、动画、数字人与人物替换任务。
+- `nvcenter-test`：通过 NerveCenter 对用户提供的 API URL 和 Key 做模型验真、签名溯源，
+  或依次完成两种检测。
 
-两个 Skill 都需要 Python 3.10+、访问 `https://ergouzi.life` 的网络能力，以及在本地
+两个 Ergouzi 媒体 Skill 都需要 Python 3.10+、访问 `https://ergouzi.life` 的网络能力，以及在本地
 配置好的 Ergouzi API Key。
+
+`nvcenter-test` 需要浏览器自动化、访问 `https://nvcenter.cc` 及目标 API 的网络能力、
+已有的 NerveCenter 登录态，以及用户为当前任务提供的 API Key。检测会将连接信息发送给
+NerveCenter，可能消耗 API 额度并生成公开报告；该 Skill 不附带可执行脚本。
 
 ## 安装
 
