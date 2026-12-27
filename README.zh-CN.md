@@ -20,11 +20,12 @@ New API 及其他可复用工作流。
 
 当前提供以下 portable Skills：
 
+- `ergouzi-assistant`：基于公开知识库两跳检索与 10 个可执行 Playbook，提供 Ergouzi 业务答疑、实时须知查询，以及 Codex / Claude Code / Cursor / Cherry Studio / AgentDesk / Media MCP 等本地配置与排障代操作。
 - `ergouzi-image-gen`：提交和管理 Ergouzi 图片生成、编辑、虚拟试衣、放大与背景移除任务。
 - `ergouzi-video-gen`：提交和管理 Ergouzi 视频生成、动画、数字人与人物替换任务。
 
-两个 Skill 都需要 Python 3.10+、访问 `https://ergouzi.life` 的网络能力，以及在本地
-配置好的 Ergouzi API Key。
+- `ergouzi-assistant` 需要 Python 3.10+ 与访问 `https://doc.ergouzi.life` 的网络能力，无需配置 API Key。
+- `ergouzi-image-gen` 与 `ergouzi-video-gen` 需要 Python 3.10+、访问 `https://ergouzi.life` 的网络能力，以及在本地配置好的 Ergouzi API Key。
 
 ## 安装
 

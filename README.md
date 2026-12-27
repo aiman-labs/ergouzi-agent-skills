@@ -21,13 +21,19 @@ publish private Ergouzi operations Skills.
 
 Available portable Skills:
 
+- `ergouzi-assistant` answers Ergouzi product, billing, API, and troubleshooting
+  questions via two-hop public KB lookup and executes 10 guided local setup and
+  diagnostic playbooks (Codex, Claude Code, Cursor/my-cursor, Cherry Studio,
+  AgentDesk, Media Skills/MCP, API errors, billing/subscriptions).
 - `ergouzi-image-gen` submits and manages Ergouzi image generation, editing,
   virtual try-on, upscaling, and background-removal tasks.
 - `ergouzi-video-gen` submits and manages Ergouzi video generation, animation,
   avatar, and person-replacement tasks.
 
-Both Skills require Python 3.10+, network access to `https://ergouzi.life`, and
-an Ergouzi API key configured locally.
+- `ergouzi-assistant` requires Python 3.10+ and network access to
+  `https://doc.ergouzi.life` (no API key required).
+- `ergouzi-image-gen` and `ergouzi-video-gen` require Python 3.10+, network
+  access to `https://ergouzi.life`, and an Ergouzi API key configured locally.
 
 ## Installation
 

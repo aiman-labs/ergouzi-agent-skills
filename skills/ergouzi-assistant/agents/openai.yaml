@@ -1,0 +1,4 @@
+interface:
+  display_name: 'Ergouzi Assistant'
+  short_description: 'Answer Ergouzi questions and run guided local setup & troubleshooting playbooks'
+  default_prompt: 'Use $ergouzi-assistant to answer my Ergouzi question or help configure and troubleshoot my client.'
